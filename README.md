@@ -67,11 +67,12 @@ npm install
 ```
 
 Configurar la base de datos:
- 1. Abrid MySQL Workbench.
- 2. Ejecutar el fichero: sql/init.sql
+1. Abrir MySQL Workbench.
+2. Ejecutar el fichero: sql/init.sql
  Este archivo crea la base de datos y las tablas necesarias para el funcionamiento de la aplicación.
 
 Configurar las variables de entorno:
+
 Crear un archivo ```.env ``` tomando como referencia el archivo ```.env.example```
 
 ```env
