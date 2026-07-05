@@ -1,0 +1,39 @@
+###
+GET http://localhost:3000/ HTTP/1.1
+
+
+### Todos los studios
+GET http://localhost:3000/api/studios/ HTTP/1.1
+
+### Obtiene un Studio por su id
+GET http://localhost:3000/api/studios/8 HTTP/1.1
+
+### Filtrar productos
+GET http://localhost:3000/api/products/?categoria=2&precioMax=100 HTTP/1.1
+
+### Añade un nuevo Studio
+POST http://localhost:3000/api/studios/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer ...
+{
+    "name": "EMP_D"
+}
+
+### Modifica un Studio existente (cambia el nombre)
+
+PUT http://localhost:3000/api/studios/5 HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer ...
+{
+    "name": "EMP_Prueba"
+}
+
+
+### Elimina un Studio existente
+
+DELETE http://localhost:3000/api/studios/3 HTTP/1.1
+Authorization: Bearer ...
+### Obtiene todos los videojuegos de un Studio existente
+
+GET http://localhost:3000/api/studios/3/games HTTP/1.1
+

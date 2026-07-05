@@ -1,0 +1,39 @@
+###
+GET http://localhost:3000/ HTTP/1.1
+
+
+### Todos los games
+GET http://localhost:3000/api/games/ HTTP/1.1
+
+### Obtiene un Game por su id
+GET http://localhost:3000/api/games/2 HTTP/1.1
+
+### Añade un nuevo Game
+POST http://localhost:3000/api/games/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer ...
+
+{
+    "name": "J_BORRAR",
+    "release_date": "2026-05-29",
+    "studio_id": 2
+}
+
+### Modifica un Game existente (cambia el nombre)
+
+PUT http://localhost:3000/api/games/54 HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjMsImVtYWlsIjoiYW50b25pb0BnbWFpbC5jb20iLCJ1c2VybmFtZSI6IkFudG9uaW8iLCJpYXQiOjE3ODIwNDU3MjMsImV4cCI6MTc4MjEzMjEyM30._yqp5X8AF8NBLRsXHrZ4USVzekaU9SnEJeGWgJqBOvQ
+
+{
+    "name": "J_X",
+    "release_date": "2026-12-26",
+    "studio_id": 1
+}
+
+
+### Elimina un Game existente
+
+DELETE http://localhost:3000/api/games/6 HTTP/1.1
+
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjMsImVtYWlsIjoiYW50b25pb0BnbWFpbC5jb20iLCJ1c2VybmFtZSI6IkFudG9uaW8iLCJpYXQiOjE3ODIwNDU3MjMsImV4cCI6MTc4MjEzMjEyM30._yqp5X8AF8NBLRsXHrZ4USVzekaU9SnEJeGWgJqBOvQ
